@@ -29,14 +29,14 @@ def loop(rw):
         i += 1
     return tot
 
-steps = input("How many rounds do we play?")
-out = input(f"What is it going to be after {steps} steps?")
+steps = input("How many rounds do we play?: ")
+out = input(f"What is it going to be after {steps} steps?: ")
 rw_1 = RandomWalk()
 rw_2 = RandomWalk(1, 2, -3)
 rw_3 = RandomWalk(1, 2, 2)
 tot = loop(rw_3)
 print(f"Random walk after {steps} steps:", tot)
-if float(out) == tot:
+if float(out) >= tot:
     print("Congratulations, you won!")
 else:
     print("Try again next time")

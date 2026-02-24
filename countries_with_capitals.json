@@ -1,0 +1,4084 @@
+{
+  "metadata": {
+    "generated_at": "2026-02-24T15:22:56.353823Z",
+    "country_count": 250,
+    "source": "https://restcountries.com/"
+  },
+  "countries": [
+    {
+      "country": "Afghanistan",
+      "capital": "Kabul",
+      "iso2": "AF",
+      "iso3": "AFG",
+      "region": "Asia",
+      "subregion": "Southern Asia",
+      "capital_coordinates": {
+        "latitude": 34.52,
+        "longitude": 69.18
+      },
+      "timezones": [
+        "UTC+04:30"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Albania",
+      "capital": "Tirana",
+      "iso2": "AL",
+      "iso3": "ALB",
+      "region": "Europe",
+      "subregion": "Southeast Europe",
+      "capital_coordinates": {
+        "latitude": 41.32,
+        "longitude": 19.82
+      },
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Algeria",
+      "capital": "Algiers",
+      "iso2": "DZ",
+      "iso3": "DZA",
+      "region": "Africa",
+      "subregion": "Northern Africa",
+      "capital_coordinates": {
+        "latitude": 36.75,
+        "longitude": 3.05
+      },
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "American Samoa",
+      "capital": "Pago Pago",
+      "iso2": "AS",
+      "iso3": "ASM",
+      "region": "Oceania",
+      "subregion": "Polynesia",
+      "capital_coordinates": {
+        "latitude": -14.27,
+        "longitude": -170.7
+      },
+      "timezones": [
+        "UTC-11:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Andorra",
+      "capital": "Andorra la Vella",
+      "iso2": "AD",
+      "iso3": "AND",
+      "region": "Europe",
+      "subregion": "Southern Europe",
+      "capital_coordinates": {
+        "latitude": 42.5,
+        "longitude": 1.52
+      },
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Angola",
+      "capital": "Luanda",
+      "iso2": "AO",
+      "iso3": "AGO",
+      "region": "Africa",
+      "subregion": "Middle Africa",
+      "capital_coordinates": {
+        "latitude": -8.83,
+        "longitude": 13.22
+      },
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Anguilla",
+      "capital": "The Valley",
+      "iso2": "AI",
+      "iso3": "AIA",
+      "region": "Americas",
+      "subregion": "Caribbean",
+      "capital_coordinates": {
+        "latitude": 18.22,
+        "longitude": -63.05
+      },
+      "timezones": [
+        "UTC-04:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Antarctica",
+      "capital": null,
+      "iso2": "AQ",
+      "iso3": "ATA",
+      "region": "Antarctic",
+      "subregion": "",
+      "capital_coordinates": null,
+      "timezones": [
+        "UTC-03:00",
+        "UTC+03:00",
+        "UTC+05:00",
+        "UTC+06:00",
+        "UTC+07:00",
+        "UTC+08:00",
+        "UTC+10:00",
+        "UTC+12:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Antigua and Barbuda",
+      "capital": "Saint John's",
+      "iso2": "AG",
+      "iso3": "ATG",
+      "region": "Americas",
+      "subregion": "Caribbean",
+      "capital_coordinates": {
+        "latitude": 17.12,
+        "longitude": -61.85
+      },
+      "timezones": [
+        "UTC-04:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Argentina",
+      "capital": "Buenos Aires",
+      "iso2": "AR",
+      "iso3": "ARG",
+      "region": "Americas",
+      "subregion": "South America",
+      "capital_coordinates": {
+        "latitude": -34.58,
+        "longitude": -58.67
+      },
+      "timezones": [
+        "UTC-03:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Armenia",
+      "capital": "Yerevan",
+      "iso2": "AM",
+      "iso3": "ARM",
+      "region": "Asia",
+      "subregion": "Western Asia",
+      "capital_coordinates": {
+        "latitude": 40.17,
+        "longitude": 44.5
+      },
+      "timezones": [
+        "UTC+04:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Aruba",
+      "capital": "Oranjestad",
+      "iso2": "AW",
+      "iso3": "ABW",
+      "region": "Americas",
+      "subregion": "Caribbean",
+      "capital_coordinates": {
+        "latitude": 12.52,
+        "longitude": -70.03
+      },
+      "timezones": [
+        "UTC-04:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Australia",
+      "capital": "Canberra",
+      "iso2": "AU",
+      "iso3": "AUS",
+      "region": "Oceania",
+      "subregion": "Australia and New Zealand",
+      "capital_coordinates": {
+        "latitude": -35.27,
+        "longitude": 149.13
+      },
+      "timezones": [
+        "UTC+05:00",
+        "UTC+06:30",
+        "UTC+07:00",
+        "UTC+08:00",
+        "UTC+09:30",
+        "UTC+10:00",
+        "UTC+10:30",
+        "UTC+11:30"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Austria",
+      "capital": "Vienna",
+      "iso2": "AT",
+      "iso3": "AUT",
+      "region": "Europe",
+      "subregion": "Central Europe",
+      "capital_coordinates": {
+        "latitude": 48.2,
+        "longitude": 16.37
+      },
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Azerbaijan",
+      "capital": "Baku",
+      "iso2": "AZ",
+      "iso3": "AZE",
+      "region": "Asia",
+      "subregion": "Western Asia",
+      "capital_coordinates": {
+        "latitude": 40.38,
+        "longitude": 49.87
+      },
+      "timezones": [
+        "UTC+04:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Bahamas",
+      "capital": "Nassau",
+      "iso2": "BS",
+      "iso3": "BHS",
+      "region": "Americas",
+      "subregion": "Caribbean",
+      "capital_coordinates": {
+        "latitude": 25.08,
+        "longitude": -77.35
+      },
+      "timezones": [
+        "UTC-05:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Bahrain",
+      "capital": "Manama",
+      "iso2": "BH",
+      "iso3": "BHR",
+      "region": "Asia",
+      "subregion": "Western Asia",
+      "capital_coordinates": {
+        "latitude": 26.23,
+        "longitude": 50.57
+      },
+      "timezones": [
+        "UTC+03:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Bangladesh",
+      "capital": "Dhaka",
+      "iso2": "BD",
+      "iso3": "BGD",
+      "region": "Asia",
+      "subregion": "Southern Asia",
+      "capital_coordinates": {
+        "latitude": 23.72,
+        "longitude": 90.4
+      },
+      "timezones": [
+        "UTC+06:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Barbados",
+      "capital": "Bridgetown",
+      "iso2": "BB",
+      "iso3": "BRB",
+      "region": "Americas",
+      "subregion": "Caribbean",
+      "capital_coordinates": {
+        "latitude": 13.1,
+        "longitude": -59.62
+      },
+      "timezones": [
+        "UTC-04:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Belarus",
+      "capital": "Minsk",
+      "iso2": "BY",
+      "iso3": "BLR",
+      "region": "Europe",
+      "subregion": "Eastern Europe",
+      "capital_coordinates": {
+        "latitude": 53.9,
+        "longitude": 27.57
+      },
+      "timezones": [
+        "UTC+03:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Belgium",
+      "capital": "Brussels",
+      "iso2": "BE",
+      "iso3": "BEL",
+      "region": "Europe",
+      "subregion": "Western Europe",
+      "capital_coordinates": {
+        "latitude": 50.83,
+        "longitude": 4.33
+      },
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Belize",
+      "capital": "Belmopan",
+      "iso2": "BZ",
+      "iso3": "BLZ",
+      "region": "Americas",
+      "subregion": "Central America",
+      "capital_coordinates": {
+        "latitude": 17.25,
+        "longitude": -88.77
+      },
+      "timezones": [
+        "UTC-06:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Benin",
+      "capital": "Porto-Novo",
+      "iso2": "BJ",
+      "iso3": "BEN",
+      "region": "Africa",
+      "subregion": "Western Africa",
+      "capital_coordinates": {
+        "latitude": 6.48,
+        "longitude": 2.62
+      },
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Bermuda",
+      "capital": "Hamilton",
+      "iso2": "BM",
+      "iso3": "BMU",
+      "region": "Americas",
+      "subregion": "North America",
+      "capital_coordinates": {
+        "latitude": 32.28,
+        "longitude": -64.78
+      },
+      "timezones": [
+        "UTC-04:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Bhutan",
+      "capital": "Thimphu",
+      "iso2": "BT",
+      "iso3": "BTN",
+      "region": "Asia",
+      "subregion": "Southern Asia",
+      "capital_coordinates": {
+        "latitude": 27.47,
+        "longitude": 89.63
+      },
+      "timezones": [
+        "UTC+06:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Bolivia",
+      "capital": "Sucre",
+      "iso2": "BO",
+      "iso3": "BOL",
+      "region": "Americas",
+      "subregion": "South America",
+      "capital_coordinates": {
+        "latitude": -19.02,
+        "longitude": -65.26
+      },
+      "timezones": [
+        "UTC-04:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Bosnia and Herzegovina",
+      "capital": "Sarajevo",
+      "iso2": "BA",
+      "iso3": "BIH",
+      "region": "Europe",
+      "subregion": "Southeast Europe",
+      "capital_coordinates": {
+        "latitude": 43.87,
+        "longitude": 18.42
+      },
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Botswana",
+      "capital": "Gaborone",
+      "iso2": "BW",
+      "iso3": "BWA",
+      "region": "Africa",
+      "subregion": "Southern Africa",
+      "capital_coordinates": {
+        "latitude": -24.63,
+        "longitude": 25.9
+      },
+      "timezones": [
+        "UTC+02:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Bouvet Island",
+      "capital": null,
+      "iso2": "BV",
+      "iso3": "BVT",
+      "region": "Antarctic",
+      "subregion": "",
+      "capital_coordinates": null,
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Brazil",
+      "capital": "Brasília",
+      "iso2": "BR",
+      "iso3": "BRA",
+      "region": "Americas",
+      "subregion": "South America",
+      "capital_coordinates": {
+        "latitude": -15.79,
+        "longitude": -47.88
+      },
+      "timezones": [
+        "UTC-05:00",
+        "UTC-04:00",
+        "UTC-03:00",
+        "UTC-02:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "British Indian Ocean Territory",
+      "capital": "Diego Garcia",
+      "iso2": "IO",
+      "iso3": "IOT",
+      "region": "Africa",
+      "subregion": "Eastern Africa",
+      "capital_coordinates": {
+        "latitude": -7.3,
+        "longitude": 72.4
+      },
+      "timezones": [
+        "UTC+06:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "British Virgin Islands",
+      "capital": "Road Town",
+      "iso2": "VG",
+      "iso3": "VGB",
+      "region": "Americas",
+      "subregion": "Caribbean",
+      "capital_coordinates": {
+        "latitude": 18.42,
+        "longitude": -64.62
+      },
+      "timezones": [
+        "UTC-04:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Brunei",
+      "capital": "Bandar Seri Begawan",
+      "iso2": "BN",
+      "iso3": "BRN",
+      "region": "Asia",
+      "subregion": "South-Eastern Asia",
+      "capital_coordinates": {
+        "latitude": 4.88,
+        "longitude": 114.93
+      },
+      "timezones": [
+        "UTC+08:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Bulgaria",
+      "capital": "Sofia",
+      "iso2": "BG",
+      "iso3": "BGR",
+      "region": "Europe",
+      "subregion": "Southeast Europe",
+      "capital_coordinates": {
+        "latitude": 42.68,
+        "longitude": 23.32
+      },
+      "timezones": [
+        "UTC+02:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Burkina Faso",
+      "capital": "Ouagadougou",
+      "iso2": "BF",
+      "iso3": "BFA",
+      "region": "Africa",
+      "subregion": "Western Africa",
+      "capital_coordinates": {
+        "latitude": 12.37,
+        "longitude": -1.52
+      },
+      "timezones": [
+        "UTC"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Burundi",
+      "capital": "Gitega",
+      "iso2": "BI",
+      "iso3": "BDI",
+      "region": "Africa",
+      "subregion": "Eastern Africa",
+      "capital_coordinates": {
+        "latitude": -3.43,
+        "longitude": 29.93
+      },
+      "timezones": [
+        "UTC+02:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Cambodia",
+      "capital": "Phnom Penh",
+      "iso2": "KH",
+      "iso3": "KHM",
+      "region": "Asia",
+      "subregion": "South-Eastern Asia",
+      "capital_coordinates": {
+        "latitude": 11.55,
+        "longitude": 104.92
+      },
+      "timezones": [
+        "UTC+07:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Cameroon",
+      "capital": "Yaoundé",
+      "iso2": "CM",
+      "iso3": "CMR",
+      "region": "Africa",
+      "subregion": "Middle Africa",
+      "capital_coordinates": {
+        "latitude": 3.85,
+        "longitude": 11.5
+      },
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Canada",
+      "capital": "Ottawa",
+      "iso2": "CA",
+      "iso3": "CAN",
+      "region": "Americas",
+      "subregion": "North America",
+      "capital_coordinates": {
+        "latitude": 45.42,
+        "longitude": -75.7
+      },
+      "timezones": [
+        "UTC-08:00",
+        "UTC-07:00",
+        "UTC-06:00",
+        "UTC-05:00",
+        "UTC-04:00",
+        "UTC-03:30"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Cape Verde",
+      "capital": "Praia",
+      "iso2": "CV",
+      "iso3": "CPV",
+      "region": "Africa",
+      "subregion": "Western Africa",
+      "capital_coordinates": {
+        "latitude": 14.92,
+        "longitude": -23.52
+      },
+      "timezones": [
+        "UTC-01:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Caribbean Netherlands",
+      "capital": "Kralendijk",
+      "iso2": "BQ",
+      "iso3": "BES",
+      "region": "Americas",
+      "subregion": "Caribbean",
+      "capital_coordinates": {
+        "latitude": 12.14,
+        "longitude": -68.27
+      },
+      "timezones": [
+        "UTC-04:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Cayman Islands",
+      "capital": "George Town",
+      "iso2": "KY",
+      "iso3": "CYM",
+      "region": "Americas",
+      "subregion": "Caribbean",
+      "capital_coordinates": {
+        "latitude": 19.3,
+        "longitude": -81.38
+      },
+      "timezones": [
+        "UTC-05:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Central African Republic",
+      "capital": "Bangui",
+      "iso2": "CF",
+      "iso3": "CAF",
+      "region": "Africa",
+      "subregion": "Middle Africa",
+      "capital_coordinates": {
+        "latitude": 4.37,
+        "longitude": 18.58
+      },
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Chad",
+      "capital": "N'Djamena",
+      "iso2": "TD",
+      "iso3": "TCD",
+      "region": "Africa",
+      "subregion": "Middle Africa",
+      "capital_coordinates": {
+        "latitude": 12.1,
+        "longitude": 15.03
+      },
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Chile",
+      "capital": "Santiago",
+      "iso2": "CL",
+      "iso3": "CHL",
+      "region": "Americas",
+      "subregion": "South America",
+      "capital_coordinates": {
+        "latitude": -33.45,
+        "longitude": -70.67
+      },
+      "timezones": [
+        "UTC-06:00",
+        "UTC-04:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "China",
+      "capital": "Beijing",
+      "iso2": "CN",
+      "iso3": "CHN",
+      "region": "Asia",
+      "subregion": "Eastern Asia",
+      "capital_coordinates": {
+        "latitude": 39.92,
+        "longitude": 116.38
+      },
+      "timezones": [
+        "UTC+08:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Christmas Island",
+      "capital": "Flying Fish Cove",
+      "iso2": "CX",
+      "iso3": "CXR",
+      "region": "Oceania",
+      "subregion": "Australia and New Zealand",
+      "capital_coordinates": {
+        "latitude": -10.42,
+        "longitude": 105.68
+      },
+      "timezones": [
+        "UTC+07:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Cocos (Keeling) Islands",
+      "capital": "West Island",
+      "iso2": "CC",
+      "iso3": "CCK",
+      "region": "Oceania",
+      "subregion": "Australia and New Zealand",
+      "capital_coordinates": {
+        "latitude": -12.17,
+        "longitude": 96.83
+      },
+      "timezones": [
+        "UTC+06:30"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Colombia",
+      "capital": "Bogotá",
+      "iso2": "CO",
+      "iso3": "COL",
+      "region": "Americas",
+      "subregion": "South America",
+      "capital_coordinates": {
+        "latitude": 4.71,
+        "longitude": -74.07
+      },
+      "timezones": [
+        "UTC-05:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Comoros",
+      "capital": "Moroni",
+      "iso2": "KM",
+      "iso3": "COM",
+      "region": "Africa",
+      "subregion": "Eastern Africa",
+      "capital_coordinates": {
+        "latitude": -11.7,
+        "longitude": 43.23
+      },
+      "timezones": [
+        "UTC+03:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Cook Islands",
+      "capital": "Avarua",
+      "iso2": "CK",
+      "iso3": "COK",
+      "region": "Oceania",
+      "subregion": "Polynesia",
+      "capital_coordinates": {
+        "latitude": -21.2,
+        "longitude": -159.77
+      },
+      "timezones": [
+        "UTC-10:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Costa Rica",
+      "capital": "San José",
+      "iso2": "CR",
+      "iso3": "CRI",
+      "region": "Americas",
+      "subregion": "Central America",
+      "capital_coordinates": {
+        "latitude": 9.93,
+        "longitude": -84.09
+      },
+      "timezones": [
+        "UTC-06:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Croatia",
+      "capital": "Zagreb",
+      "iso2": "HR",
+      "iso3": "HRV",
+      "region": "Europe",
+      "subregion": "Southeast Europe",
+      "capital_coordinates": {
+        "latitude": 45.8,
+        "longitude": 16.0
+      },
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Cuba",
+      "capital": "Havana",
+      "iso2": "CU",
+      "iso3": "CUB",
+      "region": "Americas",
+      "subregion": "Caribbean",
+      "capital_coordinates": {
+        "latitude": 23.12,
+        "longitude": -82.35
+      },
+      "timezones": [
+        "UTC-05:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Curaçao",
+      "capital": "Willemstad",
+      "iso2": "CW",
+      "iso3": "CUW",
+      "region": "Americas",
+      "subregion": "Caribbean",
+      "capital_coordinates": {
+        "latitude": 12.1,
+        "longitude": -68.92
+      },
+      "timezones": [
+        "UTC-04:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Cyprus",
+      "capital": "Nicosia",
+      "iso2": "CY",
+      "iso3": "CYP",
+      "region": "Europe",
+      "subregion": "Southern Europe",
+      "capital_coordinates": {
+        "latitude": 35.17,
+        "longitude": 33.37
+      },
+      "timezones": [
+        "UTC+02:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Czechia",
+      "capital": "Prague",
+      "iso2": "CZ",
+      "iso3": "CZE",
+      "region": "Europe",
+      "subregion": "Central Europe",
+      "capital_coordinates": {
+        "latitude": 50.08,
+        "longitude": 14.47
+      },
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "DR Congo",
+      "capital": "Kinshasa",
+      "iso2": "CD",
+      "iso3": "COD",
+      "region": "Africa",
+      "subregion": "Middle Africa",
+      "capital_coordinates": {
+        "latitude": -4.32,
+        "longitude": 15.3
+      },
+      "timezones": [
+        "UTC+01:00",
+        "UTC+02:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Denmark",
+      "capital": "Copenhagen",
+      "iso2": "DK",
+      "iso3": "DNK",
+      "region": "Europe",
+      "subregion": "Northern Europe",
+      "capital_coordinates": {
+        "latitude": 55.67,
+        "longitude": 12.58
+      },
+      "timezones": [
+        "UTC-04:00",
+        "UTC-03:00",
+        "UTC-01:00",
+        "UTC",
+        "UTC+01:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Djibouti",
+      "capital": "Djibouti",
+      "iso2": "DJ",
+      "iso3": "DJI",
+      "region": "Africa",
+      "subregion": "Eastern Africa",
+      "capital_coordinates": {
+        "latitude": 11.58,
+        "longitude": 43.15
+      },
+      "timezones": [
+        "UTC+03:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Dominica",
+      "capital": "Roseau",
+      "iso2": "DM",
+      "iso3": "DMA",
+      "region": "Americas",
+      "subregion": "Caribbean",
+      "capital_coordinates": {
+        "latitude": 15.3,
+        "longitude": -61.4
+      },
+      "timezones": [
+        "UTC-04:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Dominican Republic",
+      "capital": "Santo Domingo",
+      "iso2": "DO",
+      "iso3": "DOM",
+      "region": "Americas",
+      "subregion": "Caribbean",
+      "capital_coordinates": {
+        "latitude": 18.47,
+        "longitude": -69.9
+      },
+      "timezones": [
+        "UTC-04:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Ecuador",
+      "capital": "Quito",
+      "iso2": "EC",
+      "iso3": "ECU",
+      "region": "Americas",
+      "subregion": "South America",
+      "capital_coordinates": {
+        "latitude": -0.22,
+        "longitude": -78.5
+      },
+      "timezones": [
+        "UTC-06:00",
+        "UTC-05:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Egypt",
+      "capital": "Cairo",
+      "iso2": "EG",
+      "iso3": "EGY",
+      "region": "Africa",
+      "subregion": "Northern Africa",
+      "capital_coordinates": {
+        "latitude": 30.05,
+        "longitude": 31.25
+      },
+      "timezones": [
+        "UTC+02:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "El Salvador",
+      "capital": "San Salvador",
+      "iso2": "SV",
+      "iso3": "SLV",
+      "region": "Americas",
+      "subregion": "Central America",
+      "capital_coordinates": {
+        "latitude": 13.7,
+        "longitude": -89.2
+      },
+      "timezones": [
+        "UTC-06:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Equatorial Guinea",
+      "capital": "Malabo",
+      "iso2": "GQ",
+      "iso3": "GNQ",
+      "region": "Africa",
+      "subregion": "Middle Africa",
+      "capital_coordinates": {
+        "latitude": 3.75,
+        "longitude": 8.78
+      },
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Eritrea",
+      "capital": "Asmara",
+      "iso2": "ER",
+      "iso3": "ERI",
+      "region": "Africa",
+      "subregion": "Eastern Africa",
+      "capital_coordinates": {
+        "latitude": 15.33,
+        "longitude": 38.93
+      },
+      "timezones": [
+        "UTC+03:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Estonia",
+      "capital": "Tallinn",
+      "iso2": "EE",
+      "iso3": "EST",
+      "region": "Europe",
+      "subregion": "Northern Europe",
+      "capital_coordinates": {
+        "latitude": 59.43,
+        "longitude": 24.72
+      },
+      "timezones": [
+        "UTC+02:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Eswatini",
+      "capital": "Mbabane",
+      "iso2": "SZ",
+      "iso3": "SWZ",
+      "region": "Africa",
+      "subregion": "Southern Africa",
+      "capital_coordinates": {
+        "latitude": -26.32,
+        "longitude": 31.13
+      },
+      "timezones": [
+        "UTC+02:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Ethiopia",
+      "capital": "Addis Ababa",
+      "iso2": "ET",
+      "iso3": "ETH",
+      "region": "Africa",
+      "subregion": "Eastern Africa",
+      "capital_coordinates": {
+        "latitude": 9.03,
+        "longitude": 38.7
+      },
+      "timezones": [
+        "UTC+03:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Falkland Islands",
+      "capital": "Stanley",
+      "iso2": "FK",
+      "iso3": "FLK",
+      "region": "Americas",
+      "subregion": "South America",
+      "capital_coordinates": {
+        "latitude": -51.7,
+        "longitude": -57.85
+      },
+      "timezones": [
+        "UTC-04:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Faroe Islands",
+      "capital": "Tórshavn",
+      "iso2": "FO",
+      "iso3": "FRO",
+      "region": "Europe",
+      "subregion": "Northern Europe",
+      "capital_coordinates": {
+        "latitude": 62.01,
+        "longitude": -6.77
+      },
+      "timezones": [
+        "UTC+00:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Fiji",
+      "capital": "Suva",
+      "iso2": "FJ",
+      "iso3": "FJI",
+      "region": "Oceania",
+      "subregion": "Melanesia",
+      "capital_coordinates": {
+        "latitude": -18.13,
+        "longitude": 178.42
+      },
+      "timezones": [
+        "UTC+12:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Finland",
+      "capital": "Helsinki",
+      "iso2": "FI",
+      "iso3": "FIN",
+      "region": "Europe",
+      "subregion": "Northern Europe",
+      "capital_coordinates": {
+        "latitude": 60.17,
+        "longitude": 24.93
+      },
+      "timezones": [
+        "UTC+02:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "France",
+      "capital": "Paris",
+      "iso2": "FR",
+      "iso3": "FRA",
+      "region": "Europe",
+      "subregion": "Western Europe",
+      "capital_coordinates": {
+        "latitude": 48.87,
+        "longitude": 2.33
+      },
+      "timezones": [
+        "UTC-10:00",
+        "UTC-09:30",
+        "UTC-09:00",
+        "UTC-08:00",
+        "UTC-04:00",
+        "UTC-03:00",
+        "UTC+01:00",
+        "UTC+02:00",
+        "UTC+03:00",
+        "UTC+04:00",
+        "UTC+05:00",
+        "UTC+10:00",
+        "UTC+11:00",
+        "UTC+12:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "French Guiana",
+      "capital": "Cayenne",
+      "iso2": "GF",
+      "iso3": "GUF",
+      "region": "Americas",
+      "subregion": "South America",
+      "capital_coordinates": {
+        "latitude": 4.94,
+        "longitude": -52.33
+      },
+      "timezones": [
+        "UTC-03:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "French Polynesia",
+      "capital": "Papeetē",
+      "iso2": "PF",
+      "iso3": "PYF",
+      "region": "Oceania",
+      "subregion": "Polynesia",
+      "capital_coordinates": {
+        "latitude": -17.53,
+        "longitude": -149.56
+      },
+      "timezones": [
+        "UTC-10:00",
+        "UTC-09:30",
+        "UTC-09:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "French Southern and Antarctic Lands",
+      "capital": "Port-aux-Français",
+      "iso2": "TF",
+      "iso3": "ATF",
+      "region": "Antarctic",
+      "subregion": "",
+      "capital_coordinates": {
+        "latitude": 48.81,
+        "longitude": -1.4
+      },
+      "timezones": [
+        "UTC+05:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Gabon",
+      "capital": "Libreville",
+      "iso2": "GA",
+      "iso3": "GAB",
+      "region": "Africa",
+      "subregion": "Middle Africa",
+      "capital_coordinates": {
+        "latitude": 0.38,
+        "longitude": 9.45
+      },
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Gambia",
+      "capital": "Banjul",
+      "iso2": "GM",
+      "iso3": "GMB",
+      "region": "Africa",
+      "subregion": "Western Africa",
+      "capital_coordinates": {
+        "latitude": 13.45,
+        "longitude": -16.57
+      },
+      "timezones": [
+        "UTC+00:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Georgia",
+      "capital": "Tbilisi",
+      "iso2": "GE",
+      "iso3": "GEO",
+      "region": "Asia",
+      "subregion": "Western Asia",
+      "capital_coordinates": {
+        "latitude": 41.68,
+        "longitude": 44.83
+      },
+      "timezones": [
+        "UTC+04:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Germany",
+      "capital": "Berlin",
+      "iso2": "DE",
+      "iso3": "DEU",
+      "region": "Europe",
+      "subregion": "Western Europe",
+      "capital_coordinates": {
+        "latitude": 52.52,
+        "longitude": 13.4
+      },
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Ghana",
+      "capital": "Accra",
+      "iso2": "GH",
+      "iso3": "GHA",
+      "region": "Africa",
+      "subregion": "Western Africa",
+      "capital_coordinates": {
+        "latitude": 5.55,
+        "longitude": -0.22
+      },
+      "timezones": [
+        "UTC"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Gibraltar",
+      "capital": "Gibraltar",
+      "iso2": "GI",
+      "iso3": "GIB",
+      "region": "Europe",
+      "subregion": "Southern Europe",
+      "capital_coordinates": {
+        "latitude": 36.13,
+        "longitude": -5.35
+      },
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Greece",
+      "capital": "Athens",
+      "iso2": "GR",
+      "iso3": "GRC",
+      "region": "Europe",
+      "subregion": "Southern Europe",
+      "capital_coordinates": {
+        "latitude": 37.98,
+        "longitude": 23.73
+      },
+      "timezones": [
+        "UTC+02:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Greenland",
+      "capital": "Nuuk",
+      "iso2": "GL",
+      "iso3": "GRL",
+      "region": "Americas",
+      "subregion": "North America",
+      "capital_coordinates": {
+        "latitude": 64.18,
+        "longitude": -51.75
+      },
+      "timezones": [
+        "UTC-04:00",
+        "UTC-03:00",
+        "UTC-01:00",
+        "UTC+00:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Grenada",
+      "capital": "St. George's",
+      "iso2": "GD",
+      "iso3": "GRD",
+      "region": "Americas",
+      "subregion": "Caribbean",
+      "capital_coordinates": {
+        "latitude": 32.38,
+        "longitude": -64.68
+      },
+      "timezones": [
+        "UTC-04:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Guadeloupe",
+      "capital": "Basse-Terre",
+      "iso2": "GP",
+      "iso3": "GLP",
+      "region": "Americas",
+      "subregion": "Caribbean",
+      "capital_coordinates": {
+        "latitude": 16.03,
+        "longitude": -61.73
+      },
+      "timezones": [
+        "UTC-04:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Guam",
+      "capital": "Hagåtña",
+      "iso2": "GU",
+      "iso3": "GUM",
+      "region": "Oceania",
+      "subregion": "Micronesia",
+      "capital_coordinates": {
+        "latitude": 13.48,
+        "longitude": 144.75
+      },
+      "timezones": [
+        "UTC+10:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Guatemala",
+      "capital": "Guatemala City",
+      "iso2": "GT",
+      "iso3": "GTM",
+      "region": "Americas",
+      "subregion": "Central America",
+      "capital_coordinates": {
+        "latitude": 14.62,
+        "longitude": -90.52
+      },
+      "timezones": [
+        "UTC-06:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Guernsey",
+      "capital": "St. Peter Port",
+      "iso2": "GG",
+      "iso3": "GGY",
+      "region": "Europe",
+      "subregion": "Northern Europe",
+      "capital_coordinates": {
+        "latitude": 49.45,
+        "longitude": -2.54
+      },
+      "timezones": [
+        "UTC+00:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Guinea",
+      "capital": "Conakry",
+      "iso2": "GN",
+      "iso3": "GIN",
+      "region": "Africa",
+      "subregion": "Western Africa",
+      "capital_coordinates": {
+        "latitude": 9.5,
+        "longitude": -13.7
+      },
+      "timezones": [
+        "UTC"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Guinea-Bissau",
+      "capital": "Bissau",
+      "iso2": "GW",
+      "iso3": "GNB",
+      "region": "Africa",
+      "subregion": "Western Africa",
+      "capital_coordinates": {
+        "latitude": 11.85,
+        "longitude": -15.58
+      },
+      "timezones": [
+        "UTC"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Guyana",
+      "capital": "Georgetown",
+      "iso2": "GY",
+      "iso3": "GUY",
+      "region": "Americas",
+      "subregion": "South America",
+      "capital_coordinates": {
+        "latitude": 6.8,
+        "longitude": -58.15
+      },
+      "timezones": [
+        "UTC-04:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Haiti",
+      "capital": "Port-au-Prince",
+      "iso2": "HT",
+      "iso3": "HTI",
+      "region": "Americas",
+      "subregion": "Caribbean",
+      "capital_coordinates": {
+        "latitude": 18.53,
+        "longitude": -72.33
+      },
+      "timezones": [
+        "UTC-05:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Heard Island and McDonald Islands",
+      "capital": null,
+      "iso2": "HM",
+      "iso3": "HMD",
+      "region": "Antarctic",
+      "subregion": "",
+      "capital_coordinates": null,
+      "timezones": [
+        "UTC+05:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Honduras",
+      "capital": "Tegucigalpa",
+      "iso2": "HN",
+      "iso3": "HND",
+      "region": "Americas",
+      "subregion": "Central America",
+      "capital_coordinates": {
+        "latitude": 14.1,
+        "longitude": -87.22
+      },
+      "timezones": [
+        "UTC-06:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Hong Kong",
+      "capital": "City of Victoria",
+      "iso2": "HK",
+      "iso3": "HKG",
+      "region": "Asia",
+      "subregion": "Eastern Asia",
+      "capital_coordinates": {
+        "latitude": 22.267,
+        "longitude": 114.188
+      },
+      "timezones": [
+        "UTC+08:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Hungary",
+      "capital": "Budapest",
+      "iso2": "HU",
+      "iso3": "HUN",
+      "region": "Europe",
+      "subregion": "Central Europe",
+      "capital_coordinates": {
+        "latitude": 47.5,
+        "longitude": 19.08
+      },
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Iceland",
+      "capital": "Reykjavik",
+      "iso2": "IS",
+      "iso3": "ISL",
+      "region": "Europe",
+      "subregion": "Northern Europe",
+      "capital_coordinates": {
+        "latitude": 64.15,
+        "longitude": -21.95
+      },
+      "timezones": [
+        "UTC"
+      ],
+      "translations": null
+    },
+    {
+      "country": "India",
+      "capital": "New Delhi",
+      "iso2": "IN",
+      "iso3": "IND",
+      "region": "Asia",
+      "subregion": "Southern Asia",
+      "capital_coordinates": {
+        "latitude": 28.6,
+        "longitude": 77.2
+      },
+      "timezones": [
+        "UTC+05:30"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Indonesia",
+      "capital": "Jakarta",
+      "iso2": "ID",
+      "iso3": "IDN",
+      "region": "Asia",
+      "subregion": "South-Eastern Asia",
+      "capital_coordinates": {
+        "latitude": -6.17,
+        "longitude": 106.82
+      },
+      "timezones": [
+        "UTC+07:00",
+        "UTC+08:00",
+        "UTC+09:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Iran",
+      "capital": "Tehran",
+      "iso2": "IR",
+      "iso3": "IRN",
+      "region": "Asia",
+      "subregion": "Southern Asia",
+      "capital_coordinates": {
+        "latitude": 35.7,
+        "longitude": 51.42
+      },
+      "timezones": [
+        "UTC+03:30"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Iraq",
+      "capital": "Baghdad",
+      "iso2": "IQ",
+      "iso3": "IRQ",
+      "region": "Asia",
+      "subregion": "Western Asia",
+      "capital_coordinates": {
+        "latitude": 33.33,
+        "longitude": 44.4
+      },
+      "timezones": [
+        "UTC+03:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Ireland",
+      "capital": "Dublin",
+      "iso2": "IE",
+      "iso3": "IRL",
+      "region": "Europe",
+      "subregion": "Northern Europe",
+      "capital_coordinates": {
+        "latitude": 53.32,
+        "longitude": -6.23
+      },
+      "timezones": [
+        "UTC"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Isle of Man",
+      "capital": "Douglas",
+      "iso2": "IM",
+      "iso3": "IMN",
+      "region": "Europe",
+      "subregion": "Northern Europe",
+      "capital_coordinates": {
+        "latitude": 54.15,
+        "longitude": -4.48
+      },
+      "timezones": [
+        "UTC+00:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Israel",
+      "capital": "Jerusalem",
+      "iso2": "IL",
+      "iso3": "ISR",
+      "region": "Asia",
+      "subregion": "Western Asia",
+      "capital_coordinates": {
+        "latitude": 31.77,
+        "longitude": 35.23
+      },
+      "timezones": [
+        "UTC+02:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Italy",
+      "capital": "Rome",
+      "iso2": "IT",
+      "iso3": "ITA",
+      "region": "Europe",
+      "subregion": "Southern Europe",
+      "capital_coordinates": {
+        "latitude": 41.9,
+        "longitude": 12.48
+      },
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Ivory Coast",
+      "capital": "Yamoussoukro",
+      "iso2": "CI",
+      "iso3": "CIV",
+      "region": "Africa",
+      "subregion": "Western Africa",
+      "capital_coordinates": {
+        "latitude": 6.82,
+        "longitude": -5.27
+      },
+      "timezones": [
+        "UTC"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Jamaica",
+      "capital": "Kingston",
+      "iso2": "JM",
+      "iso3": "JAM",
+      "region": "Americas",
+      "subregion": "Caribbean",
+      "capital_coordinates": {
+        "latitude": 17.99702,
+        "longitude": -76.79358
+      },
+      "timezones": [
+        "UTC-05:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Japan",
+      "capital": "Tokyo",
+      "iso2": "JP",
+      "iso3": "JPN",
+      "region": "Asia",
+      "subregion": "Eastern Asia",
+      "capital_coordinates": {
+        "latitude": 35.68,
+        "longitude": 139.75
+      },
+      "timezones": [
+        "UTC+09:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Jersey",
+      "capital": "Saint Helier",
+      "iso2": "JE",
+      "iso3": "JEY",
+      "region": "Europe",
+      "subregion": "Northern Europe",
+      "capital_coordinates": {
+        "latitude": 49.18,
+        "longitude": -2.1
+      },
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Jordan",
+      "capital": "Amman",
+      "iso2": "JO",
+      "iso3": "JOR",
+      "region": "Asia",
+      "subregion": "Western Asia",
+      "capital_coordinates": {
+        "latitude": 31.95,
+        "longitude": 35.93
+      },
+      "timezones": [
+        "UTC+03:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Kazakhstan",
+      "capital": "Astana",
+      "iso2": "KZ",
+      "iso3": "KAZ",
+      "region": "Asia",
+      "subregion": "Central Asia",
+      "capital_coordinates": {
+        "latitude": 51.16,
+        "longitude": 71.45
+      },
+      "timezones": [
+        "UTC+05:00",
+        "UTC+06:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Kenya",
+      "capital": "Nairobi",
+      "iso2": "KE",
+      "iso3": "KEN",
+      "region": "Africa",
+      "subregion": "Eastern Africa",
+      "capital_coordinates": {
+        "latitude": -1.28,
+        "longitude": 36.82
+      },
+      "timezones": [
+        "UTC+03:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Kiribati",
+      "capital": "South Tarawa",
+      "iso2": "KI",
+      "iso3": "KIR",
+      "region": "Oceania",
+      "subregion": "Micronesia",
+      "capital_coordinates": {
+        "latitude": 1.33,
+        "longitude": 172.98
+      },
+      "timezones": [
+        "UTC+12:00",
+        "UTC+13:00",
+        "UTC+14:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Kosovo",
+      "capital": "Pristina",
+      "iso2": "XK",
+      "iso3": "UNK",
+      "region": "Europe",
+      "subregion": "Southeast Europe",
+      "capital_coordinates": {
+        "latitude": 42.67,
+        "longitude": 21.17
+      },
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Kuwait",
+      "capital": "Kuwait City",
+      "iso2": "KW",
+      "iso3": "KWT",
+      "region": "Asia",
+      "subregion": "Western Asia",
+      "capital_coordinates": {
+        "latitude": 29.37,
+        "longitude": 47.97
+      },
+      "timezones": [
+        "UTC+03:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Kyrgyzstan",
+      "capital": "Bishkek",
+      "iso2": "KG",
+      "iso3": "KGZ",
+      "region": "Asia",
+      "subregion": "Central Asia",
+      "capital_coordinates": {
+        "latitude": 42.87,
+        "longitude": 74.6
+      },
+      "timezones": [
+        "UTC+06:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Laos",
+      "capital": "Vientiane",
+      "iso2": "LA",
+      "iso3": "LAO",
+      "region": "Asia",
+      "subregion": "South-Eastern Asia",
+      "capital_coordinates": {
+        "latitude": 17.97,
+        "longitude": 102.6
+      },
+      "timezones": [
+        "UTC+07:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Latvia",
+      "capital": "Riga",
+      "iso2": "LV",
+      "iso3": "LVA",
+      "region": "Europe",
+      "subregion": "Northern Europe",
+      "capital_coordinates": {
+        "latitude": 56.95,
+        "longitude": 24.1
+      },
+      "timezones": [
+        "UTC+02:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Lebanon",
+      "capital": "Beirut",
+      "iso2": "LB",
+      "iso3": "LBN",
+      "region": "Asia",
+      "subregion": "Western Asia",
+      "capital_coordinates": {
+        "latitude": 33.87,
+        "longitude": 35.5
+      },
+      "timezones": [
+        "UTC+02:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Lesotho",
+      "capital": "Maseru",
+      "iso2": "LS",
+      "iso3": "LSO",
+      "region": "Africa",
+      "subregion": "Southern Africa",
+      "capital_coordinates": {
+        "latitude": -29.32,
+        "longitude": 27.48
+      },
+      "timezones": [
+        "UTC+02:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Liberia",
+      "capital": "Monrovia",
+      "iso2": "LR",
+      "iso3": "LBR",
+      "region": "Africa",
+      "subregion": "Western Africa",
+      "capital_coordinates": {
+        "latitude": 6.3,
+        "longitude": -10.8
+      },
+      "timezones": [
+        "UTC"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Libya",
+      "capital": "Tripoli",
+      "iso2": "LY",
+      "iso3": "LBY",
+      "region": "Africa",
+      "subregion": "Northern Africa",
+      "capital_coordinates": {
+        "latitude": 32.88,
+        "longitude": 13.17
+      },
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Liechtenstein",
+      "capital": "Vaduz",
+      "iso2": "LI",
+      "iso3": "LIE",
+      "region": "Europe",
+      "subregion": "Western Europe",
+      "capital_coordinates": {
+        "latitude": 47.13,
+        "longitude": 9.52
+      },
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Lithuania",
+      "capital": "Vilnius",
+      "iso2": "LT",
+      "iso3": "LTU",
+      "region": "Europe",
+      "subregion": "Northern Europe",
+      "capital_coordinates": {
+        "latitude": 54.68,
+        "longitude": 25.32
+      },
+      "timezones": [
+        "UTC+02:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Luxembourg",
+      "capital": "Luxembourg",
+      "iso2": "LU",
+      "iso3": "LUX",
+      "region": "Europe",
+      "subregion": "Western Europe",
+      "capital_coordinates": {
+        "latitude": 49.6,
+        "longitude": 6.12
+      },
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Macau",
+      "capital": null,
+      "iso2": "MO",
+      "iso3": "MAC",
+      "region": "Asia",
+      "subregion": "Eastern Asia",
+      "capital_coordinates": null,
+      "timezones": [
+        "UTC+08:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Madagascar",
+      "capital": "Antananarivo",
+      "iso2": "MG",
+      "iso3": "MDG",
+      "region": "Africa",
+      "subregion": "Eastern Africa",
+      "capital_coordinates": {
+        "latitude": -18.92,
+        "longitude": 47.52
+      },
+      "timezones": [
+        "UTC+03:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Malawi",
+      "capital": "Lilongwe",
+      "iso2": "MW",
+      "iso3": "MWI",
+      "region": "Africa",
+      "subregion": "Eastern Africa",
+      "capital_coordinates": {
+        "latitude": -13.97,
+        "longitude": 33.78
+      },
+      "timezones": [
+        "UTC+02:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Malaysia",
+      "capital": "Kuala Lumpur",
+      "iso2": "MY",
+      "iso3": "MYS",
+      "region": "Asia",
+      "subregion": "South-Eastern Asia",
+      "capital_coordinates": {
+        "latitude": 3.17,
+        "longitude": 101.7
+      },
+      "timezones": [
+        "UTC+08:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Maldives",
+      "capital": "Malé",
+      "iso2": "MV",
+      "iso3": "MDV",
+      "region": "Asia",
+      "subregion": "Southern Asia",
+      "capital_coordinates": {
+        "latitude": 4.17,
+        "longitude": 73.51
+      },
+      "timezones": [
+        "UTC+05:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Mali",
+      "capital": "Bamako",
+      "iso2": "ML",
+      "iso3": "MLI",
+      "region": "Africa",
+      "subregion": "Western Africa",
+      "capital_coordinates": {
+        "latitude": 12.65,
+        "longitude": -8.0
+      },
+      "timezones": [
+        "UTC"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Malta",
+      "capital": "Valletta",
+      "iso2": "MT",
+      "iso3": "MLT",
+      "region": "Europe",
+      "subregion": "Southern Europe",
+      "capital_coordinates": {
+        "latitude": 35.88,
+        "longitude": 14.5
+      },
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Marshall Islands",
+      "capital": "Majuro",
+      "iso2": "MH",
+      "iso3": "MHL",
+      "region": "Oceania",
+      "subregion": "Micronesia",
+      "capital_coordinates": {
+        "latitude": 7.1,
+        "longitude": 171.38
+      },
+      "timezones": [
+        "UTC+12:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Martinique",
+      "capital": "Fort-de-France",
+      "iso2": "MQ",
+      "iso3": "MTQ",
+      "region": "Americas",
+      "subregion": "Caribbean",
+      "capital_coordinates": {
+        "latitude": 14.6,
+        "longitude": -61.08
+      },
+      "timezones": [
+        "UTC-04:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Mauritania",
+      "capital": "Nouakchott",
+      "iso2": "MR",
+      "iso3": "MRT",
+      "region": "Africa",
+      "subregion": "Western Africa",
+      "capital_coordinates": {
+        "latitude": 18.07,
+        "longitude": -15.97
+      },
+      "timezones": [
+        "UTC"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Mauritius",
+      "capital": "Port Louis",
+      "iso2": "MU",
+      "iso3": "MUS",
+      "region": "Africa",
+      "subregion": "Eastern Africa",
+      "capital_coordinates": {
+        "latitude": -20.15,
+        "longitude": 57.48
+      },
+      "timezones": [
+        "UTC+04:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Mayotte",
+      "capital": "Mamoudzou",
+      "iso2": "YT",
+      "iso3": "MYT",
+      "region": "Africa",
+      "subregion": "Eastern Africa",
+      "capital_coordinates": {
+        "latitude": -12.78,
+        "longitude": 45.22
+      },
+      "timezones": [
+        "UTC+03:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Mexico",
+      "capital": "Mexico City",
+      "iso2": "MX",
+      "iso3": "MEX",
+      "region": "Americas",
+      "subregion": "North America",
+      "capital_coordinates": {
+        "latitude": 19.43,
+        "longitude": -99.13
+      },
+      "timezones": [
+        "UTC-08:00",
+        "UTC-07:00",
+        "UTC-06:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Micronesia",
+      "capital": "Palikir",
+      "iso2": "FM",
+      "iso3": "FSM",
+      "region": "Oceania",
+      "subregion": "Micronesia",
+      "capital_coordinates": {
+        "latitude": 6.92,
+        "longitude": 158.15
+      },
+      "timezones": [
+        "UTC+10:00",
+        "UTC+11:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Moldova",
+      "capital": "Chișinău",
+      "iso2": "MD",
+      "iso3": "MDA",
+      "region": "Europe",
+      "subregion": "Eastern Europe",
+      "capital_coordinates": {
+        "latitude": 47.01,
+        "longitude": 28.9
+      },
+      "timezones": [
+        "UTC+02:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Monaco",
+      "capital": "Monaco",
+      "iso2": "MC",
+      "iso3": "MCO",
+      "region": "Europe",
+      "subregion": "Western Europe",
+      "capital_coordinates": {
+        "latitude": 43.73,
+        "longitude": 7.42
+      },
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Mongolia",
+      "capital": "Ulan Bator",
+      "iso2": "MN",
+      "iso3": "MNG",
+      "region": "Asia",
+      "subregion": "Eastern Asia",
+      "capital_coordinates": {
+        "latitude": 47.92,
+        "longitude": 106.91
+      },
+      "timezones": [
+        "UTC+07:00",
+        "UTC+08:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Montenegro",
+      "capital": "Podgorica",
+      "iso2": "ME",
+      "iso3": "MNE",
+      "region": "Europe",
+      "subregion": "Southeast Europe",
+      "capital_coordinates": {
+        "latitude": 42.43,
+        "longitude": 19.27
+      },
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Montserrat",
+      "capital": "Plymouth",
+      "iso2": "MS",
+      "iso3": "MSR",
+      "region": "Americas",
+      "subregion": "Caribbean",
+      "capital_coordinates": {
+        "latitude": 16.7,
+        "longitude": -62.22
+      },
+      "timezones": [
+        "UTC-04:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Morocco",
+      "capital": "Rabat",
+      "iso2": "MA",
+      "iso3": "MAR",
+      "region": "Africa",
+      "subregion": "Northern Africa",
+      "capital_coordinates": {
+        "latitude": 34.02,
+        "longitude": -6.82
+      },
+      "timezones": [
+        "UTC"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Mozambique",
+      "capital": "Maputo",
+      "iso2": "MZ",
+      "iso3": "MOZ",
+      "region": "Africa",
+      "subregion": "Eastern Africa",
+      "capital_coordinates": {
+        "latitude": -25.95,
+        "longitude": 32.58
+      },
+      "timezones": [
+        "UTC+02:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Myanmar",
+      "capital": "Naypyidaw",
+      "iso2": "MM",
+      "iso3": "MMR",
+      "region": "Asia",
+      "subregion": "South-Eastern Asia",
+      "capital_coordinates": {
+        "latitude": 19.76,
+        "longitude": 96.07
+      },
+      "timezones": [
+        "UTC+06:30"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Namibia",
+      "capital": "Windhoek",
+      "iso2": "NA",
+      "iso3": "NAM",
+      "region": "Africa",
+      "subregion": "Southern Africa",
+      "capital_coordinates": {
+        "latitude": -22.57,
+        "longitude": 17.08
+      },
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Nauru",
+      "capital": "Yaren",
+      "iso2": "NR",
+      "iso3": "NRU",
+      "region": "Oceania",
+      "subregion": "Micronesia",
+      "capital_coordinates": {
+        "latitude": -0.55,
+        "longitude": 166.92
+      },
+      "timezones": [
+        "UTC+12:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Nepal",
+      "capital": "Kathmandu",
+      "iso2": "NP",
+      "iso3": "NPL",
+      "region": "Asia",
+      "subregion": "Southern Asia",
+      "capital_coordinates": {
+        "latitude": 27.72,
+        "longitude": 85.32
+      },
+      "timezones": [
+        "UTC+05:45"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Netherlands",
+      "capital": "Amsterdam",
+      "iso2": "NL",
+      "iso3": "NLD",
+      "region": "Europe",
+      "subregion": "Western Europe",
+      "capital_coordinates": {
+        "latitude": 52.35,
+        "longitude": 4.92
+      },
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "New Caledonia",
+      "capital": "Nouméa",
+      "iso2": "NC",
+      "iso3": "NCL",
+      "region": "Oceania",
+      "subregion": "Melanesia",
+      "capital_coordinates": {
+        "latitude": -22.27,
+        "longitude": 166.45
+      },
+      "timezones": [
+        "UTC+11:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "New Zealand",
+      "capital": "Wellington",
+      "iso2": "NZ",
+      "iso3": "NZL",
+      "region": "Oceania",
+      "subregion": "Australia and New Zealand",
+      "capital_coordinates": {
+        "latitude": -41.3,
+        "longitude": 174.78
+      },
+      "timezones": [
+        "UTC-11:00",
+        "UTC-10:00",
+        "UTC+12:00",
+        "UTC+12:45",
+        "UTC+13:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Nicaragua",
+      "capital": "Managua",
+      "iso2": "NI",
+      "iso3": "NIC",
+      "region": "Americas",
+      "subregion": "Central America",
+      "capital_coordinates": {
+        "latitude": 12.13,
+        "longitude": -86.25
+      },
+      "timezones": [
+        "UTC-06:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Niger",
+      "capital": "Niamey",
+      "iso2": "NE",
+      "iso3": "NER",
+      "region": "Africa",
+      "subregion": "Western Africa",
+      "capital_coordinates": {
+        "latitude": 13.52,
+        "longitude": 2.12
+      },
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Nigeria",
+      "capital": "Abuja",
+      "iso2": "NG",
+      "iso3": "NGA",
+      "region": "Africa",
+      "subregion": "Western Africa",
+      "capital_coordinates": {
+        "latitude": 9.08,
+        "longitude": 7.53
+      },
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Niue",
+      "capital": "Alofi",
+      "iso2": "NU",
+      "iso3": "NIU",
+      "region": "Oceania",
+      "subregion": "Polynesia",
+      "capital_coordinates": {
+        "latitude": -19.02,
+        "longitude": -169.92
+      },
+      "timezones": [
+        "UTC-11:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Norfolk Island",
+      "capital": "Kingston",
+      "iso2": "NF",
+      "iso3": "NFK",
+      "region": "Oceania",
+      "subregion": "Australia and New Zealand",
+      "capital_coordinates": {
+        "latitude": -29.05,
+        "longitude": 167.97
+      },
+      "timezones": [
+        "UTC+11:30"
+      ],
+      "translations": null
+    },
+    {
+      "country": "North Korea",
+      "capital": "Pyongyang",
+      "iso2": "KP",
+      "iso3": "PRK",
+      "region": "Asia",
+      "subregion": "Eastern Asia",
+      "capital_coordinates": {
+        "latitude": 39.02,
+        "longitude": 125.75
+      },
+      "timezones": [
+        "UTC+09:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "North Macedonia",
+      "capital": "Skopje",
+      "iso2": "MK",
+      "iso3": "MKD",
+      "region": "Europe",
+      "subregion": "Southeast Europe",
+      "capital_coordinates": {
+        "latitude": 42.0,
+        "longitude": 21.43
+      },
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Northern Mariana Islands",
+      "capital": "Saipan",
+      "iso2": "MP",
+      "iso3": "MNP",
+      "region": "Oceania",
+      "subregion": "Micronesia",
+      "capital_coordinates": {
+        "latitude": 15.2,
+        "longitude": 145.75
+      },
+      "timezones": [
+        "UTC+10:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Norway",
+      "capital": "Oslo",
+      "iso2": "NO",
+      "iso3": "NOR",
+      "region": "Europe",
+      "subregion": "Northern Europe",
+      "capital_coordinates": {
+        "latitude": 59.92,
+        "longitude": 10.75
+      },
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Oman",
+      "capital": "Muscat",
+      "iso2": "OM",
+      "iso3": "OMN",
+      "region": "Asia",
+      "subregion": "Western Asia",
+      "capital_coordinates": {
+        "latitude": 23.62,
+        "longitude": 58.58
+      },
+      "timezones": [
+        "UTC+04:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Pakistan",
+      "capital": "Islamabad",
+      "iso2": "PK",
+      "iso3": "PAK",
+      "region": "Asia",
+      "subregion": "Southern Asia",
+      "capital_coordinates": {
+        "latitude": 33.68,
+        "longitude": 73.05
+      },
+      "timezones": [
+        "UTC+05:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Palau",
+      "capital": "Ngerulmud",
+      "iso2": "PW",
+      "iso3": "PLW",
+      "region": "Oceania",
+      "subregion": "Micronesia",
+      "capital_coordinates": {
+        "latitude": 7.5,
+        "longitude": 134.62
+      },
+      "timezones": [
+        "UTC+09:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Palestine",
+      "capital": "Ramallah",
+      "iso2": "PS",
+      "iso3": "PSE",
+      "region": "Asia",
+      "subregion": "Western Asia",
+      "capital_coordinates": {
+        "latitude": 31.9,
+        "longitude": 35.2
+      },
+      "timezones": [
+        "UTC+02:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Panama",
+      "capital": "Panama City",
+      "iso2": "PA",
+      "iso3": "PAN",
+      "region": "Americas",
+      "subregion": "Central America",
+      "capital_coordinates": {
+        "latitude": 8.97,
+        "longitude": -79.53
+      },
+      "timezones": [
+        "UTC-05:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Papua New Guinea",
+      "capital": "Port Moresby",
+      "iso2": "PG",
+      "iso3": "PNG",
+      "region": "Oceania",
+      "subregion": "Melanesia",
+      "capital_coordinates": {
+        "latitude": -9.45,
+        "longitude": 147.18
+      },
+      "timezones": [
+        "UTC+10:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Paraguay",
+      "capital": "Asunción",
+      "iso2": "PY",
+      "iso3": "PRY",
+      "region": "Americas",
+      "subregion": "South America",
+      "capital_coordinates": {
+        "latitude": -25.28,
+        "longitude": -57.57
+      },
+      "timezones": [
+        "UTC-04:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Peru",
+      "capital": "Lima",
+      "iso2": "PE",
+      "iso3": "PER",
+      "region": "Americas",
+      "subregion": "South America",
+      "capital_coordinates": {
+        "latitude": -12.05,
+        "longitude": -77.05
+      },
+      "timezones": [
+        "UTC-05:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Philippines",
+      "capital": "Manila",
+      "iso2": "PH",
+      "iso3": "PHL",
+      "region": "Asia",
+      "subregion": "South-Eastern Asia",
+      "capital_coordinates": {
+        "latitude": 14.6,
+        "longitude": 120.97
+      },
+      "timezones": [
+        "UTC+08:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Pitcairn Islands",
+      "capital": "Adamstown",
+      "iso2": "PN",
+      "iso3": "PCN",
+      "region": "Oceania",
+      "subregion": "Polynesia",
+      "capital_coordinates": {
+        "latitude": -25.07,
+        "longitude": -130.08
+      },
+      "timezones": [
+        "UTC-08:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Poland",
+      "capital": "Warsaw",
+      "iso2": "PL",
+      "iso3": "POL",
+      "region": "Europe",
+      "subregion": "Central Europe",
+      "capital_coordinates": {
+        "latitude": 52.25,
+        "longitude": 21.0
+      },
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Portugal",
+      "capital": "Lisbon",
+      "iso2": "PT",
+      "iso3": "PRT",
+      "region": "Europe",
+      "subregion": "Southern Europe",
+      "capital_coordinates": {
+        "latitude": 38.72,
+        "longitude": -9.13
+      },
+      "timezones": [
+        "UTC-01:00",
+        "UTC"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Puerto Rico",
+      "capital": "San Juan",
+      "iso2": "PR",
+      "iso3": "PRI",
+      "region": "Americas",
+      "subregion": "Caribbean",
+      "capital_coordinates": {
+        "latitude": 18.47,
+        "longitude": -66.12
+      },
+      "timezones": [
+        "UTC-04:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Qatar",
+      "capital": "Doha",
+      "iso2": "QA",
+      "iso3": "QAT",
+      "region": "Asia",
+      "subregion": "Western Asia",
+      "capital_coordinates": {
+        "latitude": 25.28,
+        "longitude": 51.53
+      },
+      "timezones": [
+        "UTC+03:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Republic of the Congo",
+      "capital": "Brazzaville",
+      "iso2": "CG",
+      "iso3": "COG",
+      "region": "Africa",
+      "subregion": "Middle Africa",
+      "capital_coordinates": {
+        "latitude": -4.25,
+        "longitude": 15.28
+      },
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Romania",
+      "capital": "Bucharest",
+      "iso2": "RO",
+      "iso3": "ROU",
+      "region": "Europe",
+      "subregion": "Southeast Europe",
+      "capital_coordinates": {
+        "latitude": 44.43,
+        "longitude": 26.1
+      },
+      "timezones": [
+        "UTC+02:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Russia",
+      "capital": "Moscow",
+      "iso2": "RU",
+      "iso3": "RUS",
+      "region": "Europe",
+      "subregion": "Eastern Europe",
+      "capital_coordinates": {
+        "latitude": 55.75,
+        "longitude": 37.6
+      },
+      "timezones": [
+        "UTC+03:00",
+        "UTC+04:00",
+        "UTC+06:00",
+        "UTC+07:00",
+        "UTC+08:00",
+        "UTC+09:00",
+        "UTC+10:00",
+        "UTC+11:00",
+        "UTC+12:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Rwanda",
+      "capital": "Kigali",
+      "iso2": "RW",
+      "iso3": "RWA",
+      "region": "Africa",
+      "subregion": "Eastern Africa",
+      "capital_coordinates": {
+        "latitude": -1.95,
+        "longitude": 30.05
+      },
+      "timezones": [
+        "UTC+02:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Réunion",
+      "capital": "Saint-Denis",
+      "iso2": "RE",
+      "iso3": "REU",
+      "region": "Africa",
+      "subregion": "Eastern Africa",
+      "capital_coordinates": {
+        "latitude": -20.88,
+        "longitude": 55.45
+      },
+      "timezones": [
+        "UTC+04:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Saint Barthélemy",
+      "capital": "Gustavia",
+      "iso2": "BL",
+      "iso3": "BLM",
+      "region": "Americas",
+      "subregion": "Caribbean",
+      "capital_coordinates": {
+        "latitude": 17.88,
+        "longitude": -62.85
+      },
+      "timezones": [
+        "UTC-04:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Saint Helena, Ascension and Tristan da Cunha",
+      "capital": "Jamestown",
+      "iso2": "SH",
+      "iso3": "SHN",
+      "region": "Africa",
+      "subregion": "Western Africa",
+      "capital_coordinates": {
+        "latitude": -15.93,
+        "longitude": -5.72
+      },
+      "timezones": [
+        "UTC+00:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Saint Kitts and Nevis",
+      "capital": "Basseterre",
+      "iso2": "KN",
+      "iso3": "KNA",
+      "region": "Americas",
+      "subregion": "Caribbean",
+      "capital_coordinates": {
+        "latitude": 17.3,
+        "longitude": -62.72
+      },
+      "timezones": [
+        "UTC-04:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Saint Lucia",
+      "capital": "Castries",
+      "iso2": "LC",
+      "iso3": "LCA",
+      "region": "Americas",
+      "subregion": "Caribbean",
+      "capital_coordinates": {
+        "latitude": 14.0,
+        "longitude": -61.0
+      },
+      "timezones": [
+        "UTC-04:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Saint Martin",
+      "capital": "Marigot",
+      "iso2": "MF",
+      "iso3": "MAF",
+      "region": "Americas",
+      "subregion": "Caribbean",
+      "capital_coordinates": {
+        "latitude": 18.07,
+        "longitude": -63.08
+      },
+      "timezones": [
+        "UTC-04:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Saint Pierre and Miquelon",
+      "capital": "Saint-Pierre",
+      "iso2": "PM",
+      "iso3": "SPM",
+      "region": "Americas",
+      "subregion": "North America",
+      "capital_coordinates": {
+        "latitude": 46.77,
+        "longitude": -56.18
+      },
+      "timezones": [
+        "UTC-03:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Saint Vincent and the Grenadines",
+      "capital": "Kingstown",
+      "iso2": "VC",
+      "iso3": "VCT",
+      "region": "Americas",
+      "subregion": "Caribbean",
+      "capital_coordinates": {
+        "latitude": 13.13,
+        "longitude": -61.22
+      },
+      "timezones": [
+        "UTC-04:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Samoa",
+      "capital": "Apia",
+      "iso2": "WS",
+      "iso3": "WSM",
+      "region": "Oceania",
+      "subregion": "Polynesia",
+      "capital_coordinates": {
+        "latitude": -13.82,
+        "longitude": -171.77
+      },
+      "timezones": [
+        "UTC+13:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "San Marino",
+      "capital": "City of San Marino",
+      "iso2": "SM",
+      "iso3": "SMR",
+      "region": "Europe",
+      "subregion": "Southern Europe",
+      "capital_coordinates": {
+        "latitude": 43.94,
+        "longitude": 12.45
+      },
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Saudi Arabia",
+      "capital": "Riyadh",
+      "iso2": "SA",
+      "iso3": "SAU",
+      "region": "Asia",
+      "subregion": "Western Asia",
+      "capital_coordinates": {
+        "latitude": 24.65,
+        "longitude": 46.7
+      },
+      "timezones": [
+        "UTC+03:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Senegal",
+      "capital": "Dakar",
+      "iso2": "SN",
+      "iso3": "SEN",
+      "region": "Africa",
+      "subregion": "Western Africa",
+      "capital_coordinates": {
+        "latitude": 14.73,
+        "longitude": -17.63
+      },
+      "timezones": [
+        "UTC"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Serbia",
+      "capital": "Belgrade",
+      "iso2": "RS",
+      "iso3": "SRB",
+      "region": "Europe",
+      "subregion": "Southeast Europe",
+      "capital_coordinates": {
+        "latitude": 44.83,
+        "longitude": 20.5
+      },
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Seychelles",
+      "capital": "Victoria",
+      "iso2": "SC",
+      "iso3": "SYC",
+      "region": "Africa",
+      "subregion": "Eastern Africa",
+      "capital_coordinates": {
+        "latitude": -4.62,
+        "longitude": 55.45
+      },
+      "timezones": [
+        "UTC+04:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Sierra Leone",
+      "capital": "Freetown",
+      "iso2": "SL",
+      "iso3": "SLE",
+      "region": "Africa",
+      "subregion": "Western Africa",
+      "capital_coordinates": {
+        "latitude": 8.48,
+        "longitude": -13.23
+      },
+      "timezones": [
+        "UTC"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Singapore",
+      "capital": "Singapore",
+      "iso2": "SG",
+      "iso3": "SGP",
+      "region": "Asia",
+      "subregion": "South-Eastern Asia",
+      "capital_coordinates": {
+        "latitude": 1.28,
+        "longitude": 103.85
+      },
+      "timezones": [
+        "UTC+08:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Sint Maarten",
+      "capital": "Philipsburg",
+      "iso2": "SX",
+      "iso3": "SXM",
+      "region": "Americas",
+      "subregion": "Caribbean",
+      "capital_coordinates": {
+        "latitude": 18.02,
+        "longitude": -63.03
+      },
+      "timezones": [
+        "UTC-04:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Slovakia",
+      "capital": "Bratislava",
+      "iso2": "SK",
+      "iso3": "SVK",
+      "region": "Europe",
+      "subregion": "Central Europe",
+      "capital_coordinates": {
+        "latitude": 48.15,
+        "longitude": 17.12
+      },
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Slovenia",
+      "capital": "Ljubljana",
+      "iso2": "SI",
+      "iso3": "SVN",
+      "region": "Europe",
+      "subregion": "Central Europe",
+      "capital_coordinates": {
+        "latitude": 46.05,
+        "longitude": 14.52
+      },
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Solomon Islands",
+      "capital": "Honiara",
+      "iso2": "SB",
+      "iso3": "SLB",
+      "region": "Oceania",
+      "subregion": "Melanesia",
+      "capital_coordinates": {
+        "latitude": -9.43,
+        "longitude": 159.95
+      },
+      "timezones": [
+        "UTC+11:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Somalia",
+      "capital": "Mogadishu",
+      "iso2": "SO",
+      "iso3": "SOM",
+      "region": "Africa",
+      "subregion": "Eastern Africa",
+      "capital_coordinates": {
+        "latitude": 2.07,
+        "longitude": 45.33
+      },
+      "timezones": [
+        "UTC+03:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "South Africa",
+      "capital": "Pretoria",
+      "iso2": "ZA",
+      "iso3": "ZAF",
+      "region": "Africa",
+      "subregion": "Southern Africa",
+      "capital_coordinates": {
+        "latitude": -25.7,
+        "longitude": 28.22
+      },
+      "timezones": [
+        "UTC+02:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "South Georgia",
+      "capital": "King Edward Point",
+      "iso2": "GS",
+      "iso3": "SGS",
+      "region": "Antarctic",
+      "subregion": "",
+      "capital_coordinates": {
+        "latitude": -54.28,
+        "longitude": -36.5
+      },
+      "timezones": [
+        "UTC-02:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "South Korea",
+      "capital": "Seoul",
+      "iso2": "KR",
+      "iso3": "KOR",
+      "region": "Asia",
+      "subregion": "Eastern Asia",
+      "capital_coordinates": {
+        "latitude": 37.55,
+        "longitude": 126.98
+      },
+      "timezones": [
+        "UTC+09:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "South Sudan",
+      "capital": "Juba",
+      "iso2": "SS",
+      "iso3": "SSD",
+      "region": "Africa",
+      "subregion": "Middle Africa",
+      "capital_coordinates": {
+        "latitude": 4.85,
+        "longitude": 31.62
+      },
+      "timezones": [
+        "UTC+03:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Spain",
+      "capital": "Madrid",
+      "iso2": "ES",
+      "iso3": "ESP",
+      "region": "Europe",
+      "subregion": "Southern Europe",
+      "capital_coordinates": {
+        "latitude": 40.4,
+        "longitude": -3.68
+      },
+      "timezones": [
+        "UTC",
+        "UTC+01:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Sri Lanka",
+      "capital": "Sri Jayawardenepura Kotte",
+      "iso2": "LK",
+      "iso3": "LKA",
+      "region": "Asia",
+      "subregion": "Southern Asia",
+      "capital_coordinates": {
+        "latitude": 6.89,
+        "longitude": 79.9
+      },
+      "timezones": [
+        "UTC+05:30"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Sudan",
+      "capital": "Khartoum",
+      "iso2": "SD",
+      "iso3": "SDN",
+      "region": "Africa",
+      "subregion": "Northern Africa",
+      "capital_coordinates": {
+        "latitude": 15.6,
+        "longitude": 32.53
+      },
+      "timezones": [
+        "UTC+03:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Suriname",
+      "capital": "Paramaribo",
+      "iso2": "SR",
+      "iso3": "SUR",
+      "region": "Americas",
+      "subregion": "South America",
+      "capital_coordinates": {
+        "latitude": 5.83,
+        "longitude": -55.17
+      },
+      "timezones": [
+        "UTC-03:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Svalbard and Jan Mayen",
+      "capital": "Longyearbyen",
+      "iso2": "SJ",
+      "iso3": "SJM",
+      "region": "Europe",
+      "subregion": "Northern Europe",
+      "capital_coordinates": {
+        "latitude": 78.22,
+        "longitude": 15.63
+      },
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Sweden",
+      "capital": "Stockholm",
+      "iso2": "SE",
+      "iso3": "SWE",
+      "region": "Europe",
+      "subregion": "Northern Europe",
+      "capital_coordinates": {
+        "latitude": 59.33,
+        "longitude": 18.05
+      },
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Switzerland",
+      "capital": "Bern",
+      "iso2": "CH",
+      "iso3": "CHE",
+      "region": "Europe",
+      "subregion": "Western Europe",
+      "capital_coordinates": {
+        "latitude": 46.92,
+        "longitude": 7.47
+      },
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Syria",
+      "capital": "Damascus",
+      "iso2": "SY",
+      "iso3": "SYR",
+      "region": "Asia",
+      "subregion": "Western Asia",
+      "capital_coordinates": {
+        "latitude": 33.5,
+        "longitude": 36.3
+      },
+      "timezones": [
+        "UTC+02:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "São Tomé and Príncipe",
+      "capital": "São Tomé",
+      "iso2": "ST",
+      "iso3": "STP",
+      "region": "Africa",
+      "subregion": "Middle Africa",
+      "capital_coordinates": {
+        "latitude": 0.34,
+        "longitude": 6.73
+      },
+      "timezones": [
+        "UTC"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Taiwan",
+      "capital": "Taipei",
+      "iso2": "TW",
+      "iso3": "TWN",
+      "region": "Asia",
+      "subregion": "Eastern Asia",
+      "capital_coordinates": {
+        "latitude": 25.03,
+        "longitude": 121.52
+      },
+      "timezones": [
+        "UTC+08:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Tajikistan",
+      "capital": "Dushanbe",
+      "iso2": "TJ",
+      "iso3": "TJK",
+      "region": "Asia",
+      "subregion": "Central Asia",
+      "capital_coordinates": {
+        "latitude": 38.55,
+        "longitude": 68.77
+      },
+      "timezones": [
+        "UTC+05:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Tanzania",
+      "capital": "Dodoma",
+      "iso2": "TZ",
+      "iso3": "TZA",
+      "region": "Africa",
+      "subregion": "Eastern Africa",
+      "capital_coordinates": {
+        "latitude": -6.16,
+        "longitude": 35.75
+      },
+      "timezones": [
+        "UTC+03:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Thailand",
+      "capital": "Bangkok",
+      "iso2": "TH",
+      "iso3": "THA",
+      "region": "Asia",
+      "subregion": "South-Eastern Asia",
+      "capital_coordinates": {
+        "latitude": 13.75,
+        "longitude": 100.52
+      },
+      "timezones": [
+        "UTC+07:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Timor-Leste",
+      "capital": "Dili",
+      "iso2": "TL",
+      "iso3": "TLS",
+      "region": "Asia",
+      "subregion": "South-Eastern Asia",
+      "capital_coordinates": {
+        "latitude": -8.58,
+        "longitude": 125.6
+      },
+      "timezones": [
+        "UTC+09:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Togo",
+      "capital": "Lomé",
+      "iso2": "TG",
+      "iso3": "TGO",
+      "region": "Africa",
+      "subregion": "Western Africa",
+      "capital_coordinates": {
+        "latitude": 6.14,
+        "longitude": 1.21
+      },
+      "timezones": [
+        "UTC"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Tokelau",
+      "capital": "Fakaofo",
+      "iso2": "TK",
+      "iso3": "TKL",
+      "region": "Oceania",
+      "subregion": "Polynesia",
+      "capital_coordinates": {
+        "latitude": -9.38,
+        "longitude": -171.22
+      },
+      "timezones": [
+        "UTC+13:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Tonga",
+      "capital": "Nuku'alofa",
+      "iso2": "TO",
+      "iso3": "TON",
+      "region": "Oceania",
+      "subregion": "Polynesia",
+      "capital_coordinates": {
+        "latitude": -21.13,
+        "longitude": -175.2
+      },
+      "timezones": [
+        "UTC+13:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Trinidad and Tobago",
+      "capital": "Port of Spain",
+      "iso2": "TT",
+      "iso3": "TTO",
+      "region": "Americas",
+      "subregion": "Caribbean",
+      "capital_coordinates": {
+        "latitude": 10.65,
+        "longitude": -61.52
+      },
+      "timezones": [
+        "UTC-04:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Tunisia",
+      "capital": "Tunis",
+      "iso2": "TN",
+      "iso3": "TUN",
+      "region": "Africa",
+      "subregion": "Northern Africa",
+      "capital_coordinates": {
+        "latitude": 36.8,
+        "longitude": 10.18
+      },
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Turkey",
+      "capital": "Ankara",
+      "iso2": "TR",
+      "iso3": "TUR",
+      "region": "Asia",
+      "subregion": "Western Asia",
+      "capital_coordinates": {
+        "latitude": 39.93,
+        "longitude": 32.87
+      },
+      "timezones": [
+        "UTC+03:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Turkmenistan",
+      "capital": "Ashgabat",
+      "iso2": "TM",
+      "iso3": "TKM",
+      "region": "Asia",
+      "subregion": "Central Asia",
+      "capital_coordinates": {
+        "latitude": 37.95,
+        "longitude": 58.38
+      },
+      "timezones": [
+        "UTC+05:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Turks and Caicos Islands",
+      "capital": "Cockburn Town",
+      "iso2": "TC",
+      "iso3": "TCA",
+      "region": "Americas",
+      "subregion": "Caribbean",
+      "capital_coordinates": {
+        "latitude": 21.46,
+        "longitude": -71.14
+      },
+      "timezones": [
+        "UTC-04:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Tuvalu",
+      "capital": "Funafuti",
+      "iso2": "TV",
+      "iso3": "TUV",
+      "region": "Oceania",
+      "subregion": "Polynesia",
+      "capital_coordinates": {
+        "latitude": -8.52,
+        "longitude": 179.22
+      },
+      "timezones": [
+        "UTC+12:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Uganda",
+      "capital": "Kampala",
+      "iso2": "UG",
+      "iso3": "UGA",
+      "region": "Africa",
+      "subregion": "Eastern Africa",
+      "capital_coordinates": {
+        "latitude": 0.32,
+        "longitude": 32.55
+      },
+      "timezones": [
+        "UTC+03:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Ukraine",
+      "capital": "Kyiv",
+      "iso2": "UA",
+      "iso3": "UKR",
+      "region": "Europe",
+      "subregion": "Eastern Europe",
+      "capital_coordinates": {
+        "latitude": 50.43,
+        "longitude": 30.52
+      },
+      "timezones": [
+        "UTC+02:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "United Arab Emirates",
+      "capital": "Abu Dhabi",
+      "iso2": "AE",
+      "iso3": "ARE",
+      "region": "Asia",
+      "subregion": "Western Asia",
+      "capital_coordinates": {
+        "latitude": 24.47,
+        "longitude": 54.37
+      },
+      "timezones": [
+        "UTC+04:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "United Kingdom",
+      "capital": "London",
+      "iso2": "GB",
+      "iso3": "GBR",
+      "region": "Europe",
+      "subregion": "Northern Europe",
+      "capital_coordinates": {
+        "latitude": 51.5,
+        "longitude": -0.08
+      },
+      "timezones": [
+        "UTC-08:00",
+        "UTC-05:00",
+        "UTC-04:00",
+        "UTC-03:00",
+        "UTC-02:00",
+        "UTC",
+        "UTC+01:00",
+        "UTC+02:00",
+        "UTC+06:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "United States",
+      "capital": "Washington, D.C.",
+      "iso2": "US",
+      "iso3": "USA",
+      "region": "Americas",
+      "subregion": "North America",
+      "capital_coordinates": {
+        "latitude": 38.89,
+        "longitude": -77.05
+      },
+      "timezones": [
+        "UTC-12:00",
+        "UTC-11:00",
+        "UTC-10:00",
+        "UTC-09:00",
+        "UTC-08:00",
+        "UTC-07:00",
+        "UTC-06:00",
+        "UTC-05:00",
+        "UTC-04:00",
+        "UTC+10:00",
+        "UTC+12:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "United States Minor Outlying Islands",
+      "capital": "Washington DC",
+      "iso2": "UM",
+      "iso3": "UMI",
+      "region": "Americas",
+      "subregion": "North America",
+      "capital_coordinates": null,
+      "timezones": [
+        "UTC-11:00",
+        "UTC-10:00",
+        "UTC+12:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "United States Virgin Islands",
+      "capital": "Charlotte Amalie",
+      "iso2": "VI",
+      "iso3": "VIR",
+      "region": "Americas",
+      "subregion": "Caribbean",
+      "capital_coordinates": {
+        "latitude": 18.35,
+        "longitude": -64.93
+      },
+      "timezones": [
+        "UTC-04:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Uruguay",
+      "capital": "Montevideo",
+      "iso2": "UY",
+      "iso3": "URY",
+      "region": "Americas",
+      "subregion": "South America",
+      "capital_coordinates": {
+        "latitude": -34.85,
+        "longitude": -56.17
+      },
+      "timezones": [
+        "UTC-03:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Uzbekistan",
+      "capital": "Tashkent",
+      "iso2": "UZ",
+      "iso3": "UZB",
+      "region": "Asia",
+      "subregion": "Central Asia",
+      "capital_coordinates": {
+        "latitude": 41.32,
+        "longitude": 69.25
+      },
+      "timezones": [
+        "UTC+05:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Vanuatu",
+      "capital": "Port Vila",
+      "iso2": "VU",
+      "iso3": "VUT",
+      "region": "Oceania",
+      "subregion": "Melanesia",
+      "capital_coordinates": {
+        "latitude": -17.73,
+        "longitude": 168.32
+      },
+      "timezones": [
+        "UTC+11:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Vatican City",
+      "capital": "Vatican City",
+      "iso2": "VA",
+      "iso3": "VAT",
+      "region": "Europe",
+      "subregion": "Southern Europe",
+      "capital_coordinates": {
+        "latitude": 41.9,
+        "longitude": 12.45
+      },
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Venezuela",
+      "capital": "Caracas",
+      "iso2": "VE",
+      "iso3": "VEN",
+      "region": "Americas",
+      "subregion": "South America",
+      "capital_coordinates": {
+        "latitude": 10.48,
+        "longitude": -66.87
+      },
+      "timezones": [
+        "UTC-04:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Vietnam",
+      "capital": "Hanoi",
+      "iso2": "VN",
+      "iso3": "VNM",
+      "region": "Asia",
+      "subregion": "South-Eastern Asia",
+      "capital_coordinates": {
+        "latitude": 21.03,
+        "longitude": 105.85
+      },
+      "timezones": [
+        "UTC+07:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Wallis and Futuna",
+      "capital": "Mata-Utu",
+      "iso2": "WF",
+      "iso3": "WLF",
+      "region": "Oceania",
+      "subregion": "Polynesia",
+      "capital_coordinates": {
+        "latitude": -13.95,
+        "longitude": -171.93
+      },
+      "timezones": [
+        "UTC+12:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Western Sahara",
+      "capital": "El Aaiún",
+      "iso2": "EH",
+      "iso3": "ESH",
+      "region": "Africa",
+      "subregion": "Northern Africa",
+      "capital_coordinates": {
+        "latitude": -13.28,
+        "longitude": 27.14
+      },
+      "timezones": [
+        "UTC+00:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Yemen",
+      "capital": "Sana'a",
+      "iso2": "YE",
+      "iso3": "YEM",
+      "region": "Asia",
+      "subregion": "Western Asia",
+      "capital_coordinates": {
+        "latitude": 15.37,
+        "longitude": 44.19
+      },
+      "timezones": [
+        "UTC+03:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Zambia",
+      "capital": "Lusaka",
+      "iso2": "ZM",
+      "iso3": "ZMB",
+      "region": "Africa",
+      "subregion": "Eastern Africa",
+      "capital_coordinates": {
+        "latitude": -15.42,
+        "longitude": 28.28
+      },
+      "timezones": [
+        "UTC+02:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Zimbabwe",
+      "capital": "Harare",
+      "iso2": "ZW",
+      "iso3": "ZWE",
+      "region": "Africa",
+      "subregion": "Southern Africa",
+      "capital_coordinates": {
+        "latitude": -17.82,
+        "longitude": 31.03
+      },
+      "timezones": [
+        "UTC+02:00"
+      ],
+      "translations": null
+    },
+    {
+      "country": "Åland Islands",
+      "capital": "Mariehamn",
+      "iso2": "AX",
+      "iso3": "ALA",
+      "region": "Europe",
+      "subregion": "Northern Europe",
+      "capital_coordinates": {
+        "latitude": 60.12,
+        "longitude": 19.9
+      },
+      "timezones": [
+        "UTC+02:00"
+      ],
+      "translations": null
+    }
+  ]
+}
