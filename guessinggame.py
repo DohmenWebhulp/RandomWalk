@@ -24,13 +24,6 @@ class GuessingGame:
             print("Invalid Input. Try Again.")
             return [guess, False]
         
-    def last_first_countries_and_cities(self):
-        guess = input(f"Pick a country or city which first letter is the same as the last letter of {self.word}")
-        if guess.isalpha():
-            if guess[0] == self.word[-1]:
-                pass
-        else:
-            print("Invalid Input. Try Again.")
 #Player 1 input
 while True:
     word = input("I am going to type a word with 10 letters, and you try to guess it: ")
